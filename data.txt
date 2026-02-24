@@ -1,0 +1,7 @@
+accountant Petr Petrov Petrovich  40000 0.8
+sysadmin Sidr Sidorov Sidorovich  35000 3
+computer monitor router
+programmer Sergey Sergeev Sergeevich  45000 middle 2
+C++ Python
+secretary Maria Smirnova Ivanovna  30000
+director Ivan Ivanov Ivanovich 50000
